@@ -1,7 +1,7 @@
 # Goal
 We would like to compare different policies performance.
 
-## Definitions
+### Definitions
 
  * **Experiment**: English description of what we're trying to do with a given policy
  * **Seed**: each experiment is run multiple times such that we can capture the variability of the results
