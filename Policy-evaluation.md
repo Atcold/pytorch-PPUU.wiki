@@ -18,3 +18,4 @@ We would like to compare different policies performance.
 # Jupyter resources
 
  * Full screen single cell: https://github.com/scottlittle/expand-cell-fullscreen
+ * `bqplot`: https://github.com/bloomberg/bqplot
