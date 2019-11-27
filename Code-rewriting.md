@@ -5,3 +5,5 @@ While rewriting it from scratch, the following aspects should be taken in accoun
  - Normalisation should only happen in one place
  - PyGame should **not** be used to generate the observations (limited to 3 channels)
  - Models **musn't** be saved because they **cannot** be saved (they are classes instantiations!)
+ - One file for all environments
+ - Do not return a tuple / list (use a dictionary instead)
