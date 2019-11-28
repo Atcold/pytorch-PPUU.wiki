@@ -7,3 +7,5 @@ While rewriting it from scratch, the following aspects should be taken in accoun
  - Models **musn't** be saved because they **cannot** be saved (they are classes instantiations!)
  - One file for all environments
  - Do not return a tuple / list (use a dictionary instead)
+ - Display and observation rendering resolution **must** not be tied together
+ - Need to have a relative view as well (display only a neighbourhood around the ego car)
