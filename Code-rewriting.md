@@ -9,3 +9,4 @@ While rewriting it from scratch, the following aspects should be taken in accoun
  - Do not return a tuple / list (use a dictionary instead)
  - Display and observation rendering resolution **must** not be tied together
  - Need to have a relative view as well (display only a neighbourhood around the ego car)
+ - [JZ] We shouldn't pass the opt object around. It is better to only pass what we need.
